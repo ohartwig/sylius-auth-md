@@ -1,3 +1,9 @@
+## [1.1.47](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.46...v1.1.47) (2026-11-24)
+
+### :bug: Fixes
+
+* **deps:** update dependency twig/twig to ^3.31.1 [security] ([8b44bae](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/commit/8b44baee7e7ebf0f37245139120da8428c1074f9))
+
 ## [1.1.46](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.45...v1.1.46) (2026-11-20)
 
 ### :repeat: Chores
