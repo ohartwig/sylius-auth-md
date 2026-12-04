@@ -1,3 +1,9 @@
+## [1.1.48](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.47...v1.1.48) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** allow PHPUnit 13 beside 11.5 ([e235398](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/commit/e235398225b768d4dba53d69d8da21ae33e989fd))
+
 ## [1.1.47](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.46...v1.1.47) (2026-11-24)
 
 ### :bug: Fixes
