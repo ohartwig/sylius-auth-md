@@ -1,3 +1,9 @@
+## [1.1.50](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.49...v1.1.50) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([c03ffdf](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/commit/c03ffdf2f442bc9c21d9d491e4cf229ac89f22a1))
+
 ## [1.1.49](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.48...v1.1.49) (2026-12-04)
 
 ### :repeat: Chores
