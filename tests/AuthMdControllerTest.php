@@ -73,9 +73,20 @@ final class AuthMdControllerTest extends TestCase
     {
         $body = $this->render();
 
-        self::assertStringContainsString('/.well-known/oauth-protected-resource', $body);
         self::assertStringContainsString('/.well-known/oauth-authorization-server', $body);
         self::assertStringContainsString('/robots.txt', $body);
+    }
+
+    /**
+     * RFC 9728 §3.1: the bare protected-resource URI describes the domain —
+     * next to koh/sylius-poppy it names the Poppy issuer — not the MCP
+     * endpoint. The method guarding a resource names its path-inserted
+     * metadata in its own section; the generic list must not send agents to
+     * the bare URI.
+     */
+    public function testDoesNotSendAgentsToTheBareProtectedResourceUri(): void
+    {
+        self::assertStringNotContainsString('/.well-known/oauth-protected-resource`', $this->render());
     }
 
     /**
