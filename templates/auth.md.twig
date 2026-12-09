@@ -11,6 +11,12 @@
     would be published whatever the installation enforces (AUD-068-F01).
     Limits belong in the documentation of the method that enforces them.
 
+    The protected resource metadata is not listed here: per RFC 9728 3.1 it
+    sits at a path that depends on the resource (for the MCP endpoint,
+    /.well-known/oauth-protected-resource/_mcp), and the bare URI describes
+    the domain — with koh/sylius-poppy it names the Poppy issuer. The method
+    that guards a resource names its metadata in its own section.
+
     Override in an application at
     templates/bundles/KohSyliusAuthMdBundle/auth.md.twig.
 #}
@@ -20,7 +26,6 @@ Agent registration and authentication for **{{ channelName }}** ({{ context.base
 
 Everything below is also available as machine-readable metadata:
 
-- `{{ context.url('/.well-known/oauth-protected-resource') }}` — the protected resource
 - `{{ context.url('/.well-known/oauth-authorization-server') }}` — endpoints and the `agent_auth` block
 
 {% for method in methods %}
