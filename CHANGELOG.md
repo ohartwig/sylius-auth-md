@@ -1,3 +1,9 @@
+## [1.1.51](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.50...v1.1.51) (2026-12-09)
+
+### :bug: Fixes
+
+* **auth-md:** stop sending agents to the bare protected resource metadata ([d34516f](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/commit/d34516f37d37850792a8cf61507524d66287d79c))
+
 ## [1.1.50](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-auth-md/compare/v1.1.49...v1.1.50) (2026-12-05)
 
 ### :repeat: Chores
